@@ -25,7 +25,7 @@ What sets me apart: I combine a systems engineering background with modern AI to
 
 > Sit with the customer, understand the real problem, and take the solution all the way to production.
 
-| | |
+| Stage | What I do |
 |---|---|
 | 🔎 **Discover** | Map how a team actually operates, find the bottleneck, and define the scope with the people who live the problem. |
 | 🧩 **Design** | Choose the architecture and document the trade-offs (ADRs) so decisions stay clear after I leave the room. |
